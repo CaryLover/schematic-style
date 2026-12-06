@@ -1,0 +1,4 @@
+interface:
+  display_name: "原理图可读性风格"
+  short_description: "评审原理图或截图，按清晰直连风格绘制和整理页面，并逐脚核对连接"
+  default_prompt: "请用 $easyeda-schematic-style 评审这张原理图，指出哪些局部回路难以沿线阅读，并给出具体画法。"
