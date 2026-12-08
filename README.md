@@ -6,6 +6,8 @@
 
 试着从输出 `VOUT` 找到芯片的 `FB` 脚。左图沿 R1 和分压中点就能走到 U1。右图的电气连接相同，读者却要在 U1、R1 和 R2 之间查找三个同名标签。[查看两幅图的引脚对照表](references/power-stage.md)
 
+对于芯片和连接器两侧成排的信号端口，从引脚沿导线向外看，先遇到端口尖端，最后读到网名。器件右侧的网名排在端口右边，器件左侧的网名排在左边。[查看两侧端口的正反图例](references/interface-port-style.png)
+
 ## 安装到你的 Agent
 
 三个 Agent 共用仓库根目录的 `SKILL.md`。安装时将技能文件夹命名为 `easyeda-schematic-style`，并保留其中的 `references/` 目录。其他能加载 Agent Skills 的工具也可按各自的目录约定使用这份文件。[查看技能正文](SKILL.md)
