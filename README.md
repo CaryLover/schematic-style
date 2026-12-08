@@ -8,6 +8,8 @@
 
 对于芯片和连接器两侧成排的信号端口，从引脚沿导线向外看，先遇到端口尖端，最后读到网名。器件右侧的网名排在端口右边，器件左侧的网名排在左边。[查看两侧端口的正反图例](references/interface-port-style.png)
 
+横杠形电源符号的网名与横杠居中对齐，中间留约 0.6 个大写字高。换字号后，按可见字形复核这段留白。[查看电源标签间距对照](references/power-name-gap.png)
+
 ## 安装到你的 Agent
 
 三个 Agent 共用仓库根目录的 `SKILL.md`。安装时将技能文件夹命名为 `easyeda-schematic-style`，并保留其中的 `references/` 目录。其他能加载 Agent Skills 的工具也可按各自的目录约定使用这份文件。[查看技能正文](SKILL.md)
